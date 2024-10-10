@@ -12,6 +12,8 @@ Each team member conducted 1 to 2 interviews and surveys while 2 site observatio
 ## Survey Analysis
 
 ## Observation Analysis
+![observation-1](https://github.com/user-attachments/assets/d6f49e71-5d62-4bf5-9cd8-30ea16e66fc0)
+![observation-2](https://github.com/user-attachments/assets/df842941-dc7f-43bc-8861-8b040618d097)
 
 ## Key Insights
 
