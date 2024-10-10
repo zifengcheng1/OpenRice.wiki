@@ -5,6 +5,11 @@
 ## Inspiration
 
 ## Interaction Storyboards
+Scenario 1: Listing an ingredient
+![storyboard-explore](https://github.com/user-attachments/assets/41145e34-3c3b-4633-a299-ddd17fda3015)
+
+Scenario 2: Exploring an ingredient
+![storyboard-listing](https://github.com/user-attachments/assets/f266efa7-8684-4ab5-b91e-3d63ffda10fd)
 
 ## UX Goals
 **UX Goal 1:** Ensure that the interface is intuitive and easy to navigate for all users, especially those unfamiliar with similar systems. The simpler the system, the more likely students will use it regularly. 
