@@ -26,10 +26,10 @@ As a result of this research, decided to develop an app that allows ingredient-s
 However, when designing the detailed user-flow we realised that because students prioritise convenience and value their time greatly, making them coordinate timings with one another would definitely lead to frustration if they cannot find common time-slots to exchange ingredients. Hence, we decided to pivot from an app to a physical installation instead to solve this issue which leads to the subsequent iteration. 
 
 ## Iteration 3
-Subsequently for our prototyping process, we aimed to make PlatePal more site-specific and streamline logistics by introducing a refrigerated locker system with an integrated kiosk. This system, similar to parcel collection lockers, would be located in the common areas of student housing blocks. The PlatePal system allows students to conveniently deposit excess ingredients they cannot use or claim ingredients left by others, helping to reduce food waste. The refrigerated lockers ensure that ingredients remain fresh while providing a user-friendly, accessible way for students to share food resources within their accommodation.
+To make PlatePal more site-specific and to streamline logistics, we are going to introduce a refrigerated locker system with an integrated kiosk. This system, similar to parcel collection lockers, would be located in the common areas of student housing blocks. The PlatePal system allows students to conveniently deposit excess ingredients they cannot use or claim ingredients left by others, helping to reduce food waste. The refrigerated lockers ensure that ingredients remain fresh while providing a user-friendly, accessible way for students to share food resources within their accommodation.
 ![foodlocker-sketch](https://github.com/user-attachments/assets/ce00c2e1-5b89-4c76-9e8e-5a431e6b5931)
 
-To develop the system, we first designed the interface using sketches and wireframes. Initially, we decided to create a vertical kiosk, but due to resources constraint, we could only use a laptop as a mock of the kiosk so it would be better for us to create a horizontal kiosk.
+To develop the system, we first designed the interface using sketches and wireframes. Initially, we decided to create a vertical kiosk, but due to resource constraints, we could only use a laptop as a mock of the kiosk so it would be better for us to create a horizontal kiosk.
 
 Version 1:
 ![sketch1](https://github.com/user-attachments/assets/dc43e658-b54a-4f32-bedd-f90ecdd4df01)
@@ -59,7 +59,7 @@ Additionally, we simultaneously designed and created the prototype for the physi
 Plan 1 involved attaching a string to a motor, which would open and close the locker door. Plan 2 used a servo motor with an attached chopstick that would act as a locking mechanism. In this plan, an incision was made into the "locker wall," and the chopstick, attached to the motor arm, would go through the incision, locking the door securely. After testing both mechanisms, Plan 2 proved to be more effective and secure, as the string in Plan 1 often got tangled and made it difficult to control the door properly. 
 ![lock](https://github.com/user-attachments/assets/f521d7b7-f5b8-45d3-87fd-0429ec314f16)
 
-To make the lockers more user-friendly, we wanted passersby to have a clear idea of what was stored inside. Therefore, we designed the locker doors to be transparent by cutting out a portion of the cardboard and replacing it with a transparent film, allowing visibility into the contents of each locker. User-testing was also conducted to ensure the system's intuitiveness and usability. 
+To make the lockers more user-friendly, we wanted passersby to have a clear idea of what was stored inside. Therefore, we designed the locker doors to be transparent by cutting out a portion of the cardboard and replacing it with a transparent film, allowing visibility into the contents of each locker. User testing was also conducted to ensure the system's intuitiveness and usability. 
 
 ## Final Version
 ![320e7e73-3df3-44b3-96ec-4aa3e9ddf17b](https://github.com/user-attachments/assets/128b980b-5978-46c2-ac2b-1581a49aad3e)
