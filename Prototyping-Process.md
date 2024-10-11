@@ -35,16 +35,14 @@ Version 1:
 ![figma-1](https://github.com/user-attachments/assets/08c2d419-acae-45b2-b40f-9b23837b4ffb)
 
 Version 2:
-(to be added)
+(sketch to be added)
 ![figma-2](https://github.com/user-attachments/assets/137299f1-6286-49cc-92b1-58ab1a8ed226)
-
-Figma Version 
 
 Then we created the high-fidelity prototype of the kiosk interface using Figma. In our initial user testing of the interface, we found that users preferred more on-screen information directly in the "Explore Ingredients" page, rather than having to click on items for details. Based on this feedback, we refined the design, moving from a gallery layout with large icons to cards that display essential information—such as purchase and expiry dates, and purchase origin—on each item card itself.
 
 Additionally, we implemented an edge-case scenario, adding a pop-up message that alerts users when they attempt to list an item but the lockers are full. After these refinements, we conducted further user testing and found that while the category icons looked appealing, they took up too much space. In response, we revised the interface to replace the icons with written tabs above the listed items, simplifying the layout and improving usability.
 
-Sketch Version 3:
+Version 3:
 ![sketch2-new](https://github.com/user-attachments/assets/43e15416-540b-4136-b389-1cf3b6da982a)
 ![figma-3](https://github.com/user-attachments/assets/0ce1ae57-edde-4146-988f-41c6bcf826a6)
 
