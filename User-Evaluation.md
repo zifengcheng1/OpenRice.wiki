@@ -1,5 +1,5 @@
 ## Methods
-For user testing, we employed two key user evaluation methods to evaluate the effectiveness and usability of the Platepal system.
+In early stages of our design process, we asked for general feedback and opinions from peers on the user interface design. Subsequently, we employed two key user evaluation methods to evaluate the effectiveness and usability of the fully built Platepal system prototype.
 
 1. **Time on Task**: 
 This method involves measuring the amount of time it takes for users to complete specific tasks on the PlatePal system. In particular, we timed how long it took participants to list ingredients and retrieve items. The goal of this evaluation was to assess the system’s efficiency and usability by determining whether users could complete tasks quickly and intuitively. 
