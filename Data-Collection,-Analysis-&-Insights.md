@@ -108,7 +108,7 @@ Overall, it is also evident from the surveys that while students do feel a sense
 Emily conducted 2 x 1h observation sessions at her Student Accommodation at peak mealtimes (12pm-1pm and 6pm-7pm). She noted the following:
 * None of the students would use the shared kitchen facilities to cook at all
 * Some individuals made use of the fridge as the refrigerator in their rooms may be too small
-* A lot of people would order take-out food (to their doorstep)
+* A lot of people would order take-out food and grocery deliveries (to their doorstep)
 * Majority of the people who ordered take-out food had leftovers and either threw it away or left it in the common fridge
 * The food left in the common fridge would either be forgotten or cleared by management
 * The bins in the common area were used often as students preferred to throw food waste there rather than in their rooms
