@@ -34,11 +34,16 @@ Version 1:
 ![sketch1](https://github.com/user-attachments/assets/dc43e658-b54a-4f32-bedd-f90ecdd4df01)
 ![figma-1](https://github.com/user-attachments/assets/08c2d419-acae-45b2-b40f-9b23837b4ffb)
 
+Then we created the high-fidelity prototype of the kiosk interface using Figma. In our initial user testing of the interface, we found that users preferred more on-screen information directly in the "Explore Ingredients" page, rather than having to click on items for details. Based on this feedback, we refined the design, moving from a gallery layout with large icons to cards that display essential information—such as purchase and expiry dates, and purchase origin—on each item card itself.
+
+![IMG_5552](https://github.com/user-attachments/assets/b0fdd1fc-d8e5-49cc-8954-e3bcbb4b8817)
+
 Version 2:
 (sketch to be added)
 ![figma-2](https://github.com/user-attachments/assets/137299f1-6286-49cc-92b1-58ab1a8ed226)
 
-Then we created the high-fidelity prototype of the kiosk interface using Figma. In our initial user testing of the interface, we found that users preferred more on-screen information directly in the "Explore Ingredients" page, rather than having to click on items for details. Based on this feedback, we refined the design, moving from a gallery layout with large icons to cards that display essential information—such as purchase and expiry dates, and purchase origin—on each item card itself.
+
+![IMG_5553](https://github.com/user-attachments/assets/4717c776-cf5c-4eb4-a125-c27262c7ee4e)
 
 Additionally, we implemented an edge-case scenario, adding a pop-up message that alerts users when they attempt to list an item but the lockers are full. After these refinements, we conducted further user testing and found that while the category icons looked appealing, they took up too much space. In response, we revised the interface to replace the icons with written tabs above the listed items, simplifying the layout and improving usability.
 
@@ -48,4 +53,18 @@ Version 3:
 
 With these changes in place, we finalised the design and began developing the kiosk interface using HTML, CSS, and JavaScript, ready for integration with the refrigerated locker system.
 
+Additionally, we simultaneously designed and created the prototype for the physical lockers. Initially, we searched for suitable materials and decided to use shoeboxes as the foundation for the lockers. Next, we focused on determining the opening and closing mechanism, ultimately considering two different approaches. 
+
+Plan 1 involved attaching a string to a motor, which would open and close the locker door. Plan 2 used a servo motor with an attached chopstick that would act as a locking mechanism. In this plan, an incision was made into the "locker wall," and the chopstick, attached to the motor arm, would go through the incision, locking the door securely. After testing both mechanisms, Plan 2 proved to be more effective and secure, as the string in Plan 1 often got tangled and made it difficult to control the door properly. 
+![lock](https://github.com/user-attachments/assets/f521d7b7-f5b8-45d3-87fd-0429ec314f16)
+
+To make the lockers more user-friendly, we wanted passersby to have a clear idea of what was stored inside. Therefore, we designed the locker doors to be transparent by cutting out a portion of the cardboard and replacing it with a transparent film, allowing visibility into the contents of each locker. User-testing was also conducted to ensure the system's intuitiveness and usability. 
+
 ## Final Version
+![320e7e73-3df3-44b3-96ec-4aa3e9ddf17b](https://github.com/user-attachments/assets/128b980b-5978-46c2-ac2b-1581a49aad3e)
+![IMG_5600](https://github.com/user-attachments/assets/baa52bc5-3c85-4739-b489-e21c6b4ed0ee)
+![IMG_A76E3856F6CA-1](https://github.com/user-attachments/assets/347fa4fe-ab5a-4bc6-b9e1-bfb777d7bd7d)
+
+The PlatePal ingredient sharing system prototype consists of four lockers, designed to facilitate ingredient sharing among students in shared accommodations. A laptop is used as a mock kiosk interface, simulating the system that users would interact with in a real-world scenario.
+
+To use the system, students first log in by entering their unit number on the kiosk. Once logged in, they can select an action—either listing ingredients they want to share or exploring available ingredients from others. The system assigns a specific locker for the user to either place or retrieve the item, ensuring an organised process. After listing an ingredient through the kiosk, the user is directed to place their item in the assigned locker. Similarly, users retrieving an item are instructed which locker to access. To enhance the realism of the prototype, wires from the motorised locking mechanism have been lengthened, taped, and hidden to replicate the look and feel of an actual locker system. This prototype not only demonstrates the functionality of the PlatePal system but also reflects a key design focus on simplicity and ease of use. By allowing users to share ingredients conveniently and securely, the system encourages sustainable food practices and fosters community interactions within student housing.
