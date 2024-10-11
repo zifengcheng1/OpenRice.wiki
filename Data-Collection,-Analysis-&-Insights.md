@@ -100,12 +100,22 @@ The survey recorded a total of 21 responses.
 * <img width="726" alt="Screenshot 2024-10-11 at 15 54 42" src="https://github.com/user-attachments/assets/18626103-0d2f-4c39-8e12-ba413f34ead1">
 * <img width="723" alt="Screenshot 2024-10-11 at 15 55 40" src="https://github.com/user-attachments/assets/18599591-76b5-4105-b43c-c3a3ef48a4bf">
 
+Overall, it is also evident from the surveys that while students do feel a sense of guilt from throwing away food and creating food waste, they are still not so keen on joining co-cooking events to share ingredients. They cited, similar to interviews, that they were short on time or may feel awkward amongst strangers. Hence, an ingredient-sharing platform would be preferable. 
 
 ## Observation Analysis
 ![observation-1](https://github.com/user-attachments/assets/d6f49e71-5d62-4bf5-9cd8-30ea16e66fc0)
 ![observation-2](https://github.com/user-attachments/assets/df842941-dc7f-43bc-8861-8b040618d097)
+Emily conducted 2 x 1h observation sessions at her Student Accommodation at peak mealtimes (12pm-1pm and 6pm-7pm). She noted the following:
+* None of the students would use the shared kitchen facilities to cook at all
+* Some individuals made use of the fridge as the refrigerator in their rooms may be too small
+* A lot of people would order take-out food (to their doorstep)
+* Majority of the people who ordered take-out food had leftovers and either threw it away or left it in the common fridge
+* The food left in the common fridge would either be forgotten or cleared by management
+* The bins in the common area were used often as students preferred to throw food waste there rather than in their rooms
 
 ## Key Insights
+The three sampling methods above provided the team with a good foundation on what international students wanted and needed. Our initial assumption that individuals would be interested in sharing ingredients and learning how to cook ethnic or cultural food was wrong. Instead, international students are often very busy juggling education and part-time jobs, hence efficiency and convenience were their priority. Anything that would be too time-consuming and required too much social interaction with other students, especially strangers, was not appealing to them at all. However, they were interested in ingredient sharing as not only can they get rid of excess ingredients, it also allows them to obtain other ingredients for free. 
 
+Hence, moving forward, the team will no longer decide to pursue the ingredient-sharing and co-cooking platform idea. Instead, the team will focus on building an ingredient sharing solution that takes into account the needs of busy and time-strapped students. Our idea will aim to address the food wastage issue in student housing as well as to provide a convenient and easy-to-use platform that will not be too time-consuming or difficult to navigate.
 
 
