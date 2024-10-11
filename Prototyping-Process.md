@@ -3,7 +3,7 @@ Our initial concept is based on literature research with the problem spaces of f
 
 The name PlatePal is a combination of "Plate" and "Pal," symbolising the essence of the app's purpose: bringing people together around food. "Plate" represents the meals that students will prepare and share, while "Pal" reflects the social aspect of the app, fostering connections and friendships among students. PlatePal is designed to encourage meaningful relationships through the shared experience of cooking and eating, making it more than just an app about food—it's about creating a sense of community and companionship. The name perfectly captures the blend of culinary and social experiences that the app aims to offer.
 
-Based on the name, several versions of the logo is created which is to be used for all our designs and artefacts. The first one from the right is settled as the final logo upon the team's agreement.
+Based on the name, several versions of the logo is created which is to be used for all our designs and artefacts. The first one from the right is settled as the final logo upon the team's agreement. A greenish-blue colour palette was chosen as Platepal's theme colour to give the interface a fresh, inviting, and modern look. This colour scheme evokes feelings of trust, cleanliness, and calmness, which aligns with the system's goal of promoting sustainability and collaboration in a friendly and approachable way.
 <img width="1110" alt="Screenshot 2024-10-11 at 4 02 12 PM" src="https://github.com/user-attachments/assets/7baef494-f55b-43d7-b054-e189c33b510b">
 
 
