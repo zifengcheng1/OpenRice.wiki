@@ -1,19 +1,19 @@
-### Figma Prototyping & Branding
+## Figma Prototyping & Branding
 Emily who was the team's design lead, built a series of wireframes on Figma as seen below. She also developed the logo and colour palette that would represent the brand moving forward. 
 
 <img width="307" alt="Screenshot 2024-10-11 at 12 49 19" src="https://github.com/user-attachments/assets/c5739b68-de68-4dd5-bb2c-c5c906e33fe1">
 
 Once the wireframes and user flows were completed, Jason who was leading the front end, took over.
 
-### Front-End
+## Front-End
 Using HTML and Javascript, Jason first built all the interactive pages outlined in the Figma file. He left space to connect the code to the back end, which would mainly use Javascript functions that could communicate with the Arduino.
 
 
-### Back-End
+## Back-End
 Once the front-end was built, James took over the back-end portion of the code. His main goal was to ensure that the front-end and Arduino and physical lockers were responsive to one another. Jason who has a good knowledge of Arduino, assisted in this portion as well.
 
 
-### Physical Build
+## Physical Build
 
 <img width="334" alt="Screenshot 2024-10-11 at 13 30 01" src="https://github.com/user-attachments/assets/b9073558-e8d1-48b1-b5ee-6db5760c7b7d">
 
