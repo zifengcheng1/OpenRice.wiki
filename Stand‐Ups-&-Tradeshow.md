@@ -23,7 +23,7 @@ Moving forward, the team will need to prepare the following for the upcoming tra
 ## Tradeshow
 ![photo_2024-10-20_14-44-06](https://github.com/user-attachments/assets/e2360d8e-eac0-46df-876f-731e6b41865e)
 
-The team had a wonderful time finally putting out work on display during the tradeshow. We think our users had a pretty fun time interacting with our prototype and the lockers. Many feedbacked that they would have loved to have a system like this in their student housing which is a testament to the fact that we have addressed our user needs. We also got quite a few questions regarding ethical issues such as expired food, abuse of the system and so on. We acknowledge that there is no such thing as a perfect system, but our goal with PlatPal is also to build a community that can appreciate and utilise these lockers properly if it were real. 
+The team had a wonderful time finally putting out work on display during the tradeshow. We think our users had a pretty fun time interacting with our prototype and the lockers. Many feedbacked that they would have loved to have a system like this in their student housing which is a testament to the fact that we have addressed our user needs. We also got quite a few questions regarding ethical issues such as expired food, abuse of the system and so on. We acknowledge that there is no such thing as a perfect system, but our goal with PlatePal is also to build a community that can appreciate and utilise these lockers properly if it were real. 
 
 ![photo_2024-10-20_14-45-34](https://github.com/user-attachments/assets/cdb0f231-2256-4210-ad94-4ba0435043ce)
 
